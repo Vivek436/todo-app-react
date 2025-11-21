@@ -1,7 +1,7 @@
 // App.jsx
 import React, { useState, useEffect } from 'react';
-import Navbar from './components/Navbar';
-import Todo from './components/Todo';
+import Navbar from './Components/Navbar';
+import Todo from './Components/Todo';
 import './App.css';
 
 function App() {
